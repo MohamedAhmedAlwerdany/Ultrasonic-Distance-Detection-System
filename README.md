@@ -2,7 +2,7 @@ Ultrasonic Distance Detection & Traffic Light Alert System
 
 Project Overview
 
-![Ultrasonic Circuit](images/WhatsApp%20Image%202026-12-17%20at%208.42.06%20PM.jpg)
+![Ultrasonic Circuit](WhatsApp%20Image%202026-12-17%20at%208.42.06%20PM.jpeg)
 
 An Arduino-based distance detection system using an HC-SR04 ultrasonic sensor and three LEDs to indicate the detected distance through a traffic-light alert system.
 
